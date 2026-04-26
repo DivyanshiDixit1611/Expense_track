@@ -12,4 +12,5 @@ import expenseRoutes from "./routes/expenses.js";
 
  app.use("/api/auth",authRoutes);
  app.use("/api/expenses",expenseRoutes);
- app.listen(5000,()=>console.log("server running"));
+ const PORT = process.env.PORT || 5000;
+ app.listen(PORT,()=>console.log(`server running on ${PORT}`));
