@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* enable dark mode (NEW WAY) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* reusable styles */
+.input {
+  @apply w-full p-2 mb-3 border rounded 
+         dark:bg-gray-700 dark:text-white;
+}
+
+.btn-gradient {
+  @apply bg-gradient-to-r from-indigo-500 to-purple-600 
+         text-white p-2 rounded-lg hover:opacity-90 transition;
+}
+
+.card {
+  @apply bg-white dark:bg-gray-800 p-5 rounded-xl shadow 
+         border border-gray-200 dark:border-gray-700;
+}

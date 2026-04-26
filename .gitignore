@@ -1,0 +1,14 @@
+# node modules
+node_modules/
+
+# env files (VERY IMPORTANT)
+.env
+server/.env
+client/.env
+
+# build files
+dist/
+build/
+
+# logs
+npm-debug.log
